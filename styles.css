@@ -1,0 +1,101 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #fff0f3; /* Fondo rosa pastel romántico */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* El "cuadrado" blanco contenedor de la carta */
+.contenedor-carta {
+  background-color: #ffffff;
+  max-width: 450px;
+  width: 100%;
+  padding: 35px 25px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(255, 75, 110, 0.15); /* Sombra suave rosada */
+  border: 1px solid #ffe3e8;
+  text-align: center;
+}
+
+/* Estilo del título */
+.titulo-principal {
+  color: #ff4b6e; /* Un tono cereza/rojo lindo */
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+.titulo-fecha {
+  color: #ff4b6e; /* Un tono cereza/rojo lindo */
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+/* Línea divisoria rosa */
+.divisor {
+  height: 2px;
+  background: linear-gradient(to right, transparent, #ffb6c1, transparent);
+  margin-bottom: 25px;
+}
+
+/* Contenedor para centrar la imagen */
+.contenedor-imagen {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 25px;
+}
+
+/* Efecto Sticker para la foto */
+.foto-sticker {
+  max-width: 85%;
+  height: auto;
+  border-radius: 15px;
+  /* El secreto del sticker: un borde blanco grueso seguido de una sombra marcada */
+  border: 6px solid #ffffff; 
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease;
+}
+
+/* Efecto interactivo si pasa el mouse o la toca en el celu */
+.foto-sticker:hover {
+  transform: scale(1.03) rotate(-1deg);
+}
+
+/* Párrafos de la carta */
+.cuerpo-carta p {
+  color: #4a4a4a;
+  font-size: 17px;
+  line-height: 1.6;
+  margin-bottom: 15px;
+  text-align: left; /* Alineado a la izquierda para mejor lectura */
+}
+
+/* Último párrafo con un estilo un poco más destacado */
+.cuerpo-carta p:last-child {
+  margin-bottom: 0;
+  font-weight: 500;
+  color: #2b2b2b;
+}
+
+/* Animación del corazón latiendo al final */
+.corazon-latido {
+  font-size: 35px;
+  margin-top: 25px;
+  display: inline-block;
+  animation: latir 1.3s infinite ease-in-out;
+}
+
+@keyframes latir {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.18); }
+  100% { transform: scale(1); }
+}
